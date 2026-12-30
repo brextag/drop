@@ -43,12 +43,13 @@ drop/
 - Node.js 20+ and npm
 - **Linux** (only if building on Linux):
   `sudo apt-get install libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev patchelf`
-- **Windows**: WebView2 runtime + MSVC C++ build tools
+- **Windows**: WebView2 runtime + MSVC C++ build tools + Rust MSVC toolchain (`rustup default stable-x86_64-pc-windows-msvc`)
 - **macOS**: Xcode Command Line Tools (`xcode-select --install`)
 
 ### Develop & Build
 ```bash
-npm --prefix packages/protocol test
+npm --prefix packages/protocol install
+npm --prefix packages/protocol run build
 npm --prefix apps/desktop install
 npm --prefix apps/desktop run tauri dev
 ```

@@ -223,6 +223,7 @@ pub fn build_macos_workflow_wflow(script: &str) -> String {
 }
 
 /// Builds a Linux Nautilus right-click script forwarding selected files/folders to Drop.
+#[cfg_attr(not(any(target_os = "linux", test)), allow(dead_code))]
 pub fn build_linux_nautilus_script(exe_path: &str) -> String {
     format!(
         r#"#!/usr/bin/env bash
