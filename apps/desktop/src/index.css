@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Inter, sans-serif;
+  background: radial-gradient(circle at 20% -10%, rgba(56, 189, 248, 0.14), transparent 42%),
+    radial-gradient(circle at 85% 15%, rgba(99, 102, 241, 0.12), transparent 38%),
+    #080d18;
+}
+
+@keyframes radar-pulse {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.65;
+  }
+  75% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+.animate-radar {
+  animation: radar-pulse 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.animate-radar-delay {
+  animation: radar-pulse 2.6s cubic-bezier(0.22, 1, 0.36, 1) 1.3s infinite;
+}
+
+/* Crisp subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.35);
+}

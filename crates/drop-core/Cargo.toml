@@ -1,0 +1,33 @@
+[package]
+name = "drop-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Core LAN discovery, WebSocket signaling, and high-speed streaming file/folder transfer engine for Drop"
+
+[dependencies]
+axum = { version = "0.8", features = ["ws", "json", "query"] }
+tower-http = { version = "0.6", features = ["cors"] }
+reqwest = { version = "0.12", default-features = false, features = ["stream", "json", "rustls-tls"] }
+tokio = { workspace = true }
+tokio-util = { version = "0.7", features = ["io"] }
+futures-util = "0.3"
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+rand = { workspace = true }
+walkdir = "2"
+mime_guess = "2"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+mdns-sd = "0.13"
+if-addrs = "0.13"
+socket2 = "0.5"
+tracing = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }
+
+[dev-dependencies]
+tempfile = "3"
+tokio-tungstenite = "0.26"

@@ -1,0 +1,18 @@
+{
+  "name": "drop-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Drop — Fast local Wi-Fi file and folder transfer across Windows, macOS, Linux, iOS, and Android (Expo Go)",
+  "scripts": {
+    "build:protocol": "npm --prefix packages/protocol run build",
+    "test:protocol": "npm --prefix packages/protocol test",
+    "dev:desktop": "npm --prefix apps/desktop run tauri dev",
+    "build:desktop": "npm --prefix apps/desktop run build",
+    "tauri:build": "npm --prefix apps/desktop run tauri build",
+    "dev:mobile": "npm --prefix apps/mobile start",
+    "export:mobile": "npm --prefix apps/mobile run export:all",
+    "test:core": "cargo test -p drop-core",
+    "test:rust": "cargo test --workspace",
+    "check:all": "npm run test:protocol && npm run test:core && npm run build:desktop && cargo check --workspace && npm run export:mobile"
+  }
+}

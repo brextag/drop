@@ -1,0 +1,16 @@
+export const colors = {
+  bg: "#080d18",
+  bgCard: "#101829",
+  bgElevated: "#152036",
+  bgInput: "#0c1322",
+  border: "#1e293b",
+  borderActive: "#38bdf8",
+  textPrimary: "#f8fafc",
+  textSecondary: "#94a3b8",
+  textMuted: "#64748b",
+  sky: "#38bdf8",
+  indigo: "#6366f1",
+  emerald: "#34d399",
+  amber: "#fbbf24",
+  rose: "#fb7185",
+};

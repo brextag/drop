@@ -1,0 +1,33 @@
+# Build outputs
+target/
+dist/
+build/
+*.drop.part
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Expo
+.expo/
+.expo-shared/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+.vscode/
+.idea/
+
+# Environment / local state
+.env
+.env.local
+ipc.json
